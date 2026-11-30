@@ -24,12 +24,12 @@
 16. Atlas and pages:
     - Atlas and histology-view pins were placed by eye (IPMN pins 3, 6, 7 corrected 2026-11-16); worth a pathologist's check.
     - Mouse-model images: the original KC/KPC/KDC paper figures are copyright, so images come from later CC BY papers using the same models; the one real KPC image (Trp53 R172H, Nature 2025, CC BY) is small (366 px) and flagged, and KDC has no open image yet.
-    - The duct + islet + vessel "triad" the user asked about is only partly supported by the sources (no source uses the word "triad"); it is rendered instead as the accurate sourced note that islets lie alongside ducts and are richly vascularised (insulo-acinar portal system). Revisit if a primary source names a formal triad.
+    - The duct + islet + vessel "triad" I asked about is only partly supported by the sources (no source uses the word "triad"); it is rendered instead as the accurate sourced note that islets lie alongside ducts and are richly vascularised (insulo-acinar portal system). Revisit if a primary source names a formal triad.
     - The PDA "spread" view orders metastatic sites (liver → peritoneum, lung, nodes) without per-organ percentages; add sourced frequencies only if an open dataset supports them.
 
 ## Next steps (agreed or proposed)
-- **Glossary** (proposed 2026-11-16, awaiting the user's go-ahead): a Glossary page of about 40 plain-language terms (cells and tissue, secretion, histology words, lesions, genes, microenvironment, mouse models), opened from a button beside the theme switch, with terms underlined on first use per page; plus "How to read the figure" keys like the KRAS one for the desmoplasia and progression figures only.
-- **Lesion figures**: the user will supply figures to replace the removed histology cartoons in the lesion views.
+- **Glossary** (proposed 2026-11-16, not started): a Glossary page of about 40 plain-language terms (cells and tissue, secretion, histology words, lesions, genes, microenvironment, mouse models), opened from a button beside the theme switch, with terms underlined on first use per page; plus "How to read the figure" keys like the KRAS one for the desmoplasia and progression figures only.
+- **Lesion figures**: I will supply figures to replace the removed histology cartoons in the lesion views.
 - Open items from the 2026-11-15 review: one figure manifest and one numbers table with a source test; per-tab tests with the smoke test served over http; figure folder renames and older figures light-default; content gaps (WHO 2019 terms, chronic pancreatitis vs PDA pitfall box, IPMN risk features).
 - The TypeScript module and its 23 tests were removed (2026-11-16). Port the tissue-rule checks to a small Python test (one intercalated duct per acinus, no overlapping acini or acini in the islet, reach, packing above 45%, capillary reach, islet composition, manifest checksums) so the rules stay enforced.
 - Disease states still to add: type 1 diabetes (beta-cell loss, insulitis), type 2 (islet amyloid, reduced beta cells).

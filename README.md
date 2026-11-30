@@ -6,7 +6,7 @@
 
 [![Watch a one-minute tour of the tool](docs/images/video-poster.jpg)](https://osamashiraz.github.io/pancreas-atlas/video/pancreas-atlas-showcase.mp4)
 
-A free, open learning tool that walks from the normal human pancreas, its exocrine and endocrine parts, to its diseases: pancreatitis, the precursor lesions of pancreatic cancer, and pancreatic ductal adenocarcinoma (PDA). Every step is shown three ways: an interactive illustrated figure of the mechanism, real H&E micrographs of what it looks like under the microscope, and an interactive 3D model that zooms from the whole organ down to single cells.
+An open learning tool that walks from the normal human pancreas, its exocrine and endocrine parts, to its diseases: pancreatitis, the precursor lesions of pancreatic cancer, and pancreatic ductal adenocarcinoma (PDA). Every step is shown three ways: an interactive illustrated figure of the mechanism, real H&E micrographs of what it looks like under the microscope, and an interactive 3D model that zooms from the whole organ down to single cells.
 
 ## A note on terms
 
@@ -14,7 +14,7 @@ Pancreatic ductal adenocarcinoma is written several ways in the literature: **PD
 
 ## How it relates to other resources
 
-This is not a reference work. For depth, use the comprehensive resources, for example:
+This is not a reference work. For depth, use the fuller resources, for example:
 
 - [PathologyOutlines.com](https://www.pathologyoutlines.com/pancreas.html), for the full surgical pathology of the pancreas: every entity, its criteria, its differential diagnosis, its stains and the WHO terms;
 - [Pancreatlas](https://pancreatlas.org) (Vanderbilt), for large collections of high-resolution human pancreas and islet images.
@@ -90,25 +90,31 @@ The full table with what each source is used for is in [`docs/GUIDE.md`](docs/GU
 
 ## Repository layout
 
-| Path                               | What                                                                                                                                                                                                                     |
-| ---------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| `dist/pancreas-organ-to-cell.html` | The built viewer (published to GitHub Pages)                                                                                                                                                                             |
-| `dist/atlas/`                      | The atlas images, loaded by the page only when the atlas is opened                                                                                                                                                       |
-| `dist/figures/`                    | The interactive illustrated figures, embedded in the pages                                                                                                                                                               |
+| Path                               | What                                                                                                                                                                                                                          |
+| ---------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `dist/pancreas-organ-to-cell.html` | The built viewer (published to GitHub Pages)                                                                                                                                                                                  |
+| `dist/atlas/`                      | The atlas images, loaded by the page only when the atlas is opened                                                                                                                                                            |
+| `dist/figures/`                    | The interactive illustrated figures, embedded in the pages                                                                                                                                                                    |
 | `viewer/`                          | Viewer sources (`template.html`, `src/app.js`, `src/atlas.json`, `src/figure-embed.html`), images (`assets/`), build script, tests (`test/smoke.py`, `test/atlas_check.py`, `test/profile.py`), earlier versions in `legacy/` |
-| `repo/`                            | Model data and the Python builders                                                                                                                  |
-| `docs/`                            | Specification, backlog, change history, sources, the full guide, README images                                                                                                                                                           |
+| `repo/`                            | Model data and the Python builders                                                                                                                                                                                            |
+| `docs/`                            | Specification, backlog, change history, sources, the full guide, README images                                                                                                                                                |
 
 ### Run it locally
 
 Open `dist/pancreas-organ-to-cell.html` in a browser (it needs internet for three.js and fonts). To rebuild it, run from the repository folder:
 
 ```bash
-python3 viewer/build_viewer.py repo dist/pancreas-organ-to-cell.html   # writes the page; dist/atlas and dist/figures are copied beside it
+python3 viewer/build_viewer.py repo dist/pancreas-organ-to-cell.html   # writes the page and copies dist/atlas beside it
 python3 viewer/test/atlas_check.py                                       # checks the atlas sources, credits and licences
 ```
 
-Python builders need `numpy` and `scipy`; the smoke test needs `playwright`. Pushing a new `dist/` to `main` republishes the GitHub Pages site.
+Python builders need `numpy` and `scipy`; the smoke test needs `playwright`. The interactive figures in `dist/figures/` are built
+separately and their sources are not in this repository; a build without them keeps the figures already in `dist/figures/`. Pushing a new `dist/` to `main` republishes the GitHub Pages site.
+
+## What comes next
+
+- **Diabetes**: the endocrine side of the pancreas in disease, starting from the islets already in the tool: type 1 and type 2
+  diabetes, and diabetes after chronic pancreatitis and with pancreatic cancer.
 
 ## Feedback, collaboration and contributions
 
@@ -125,4 +131,8 @@ This work is evolving. Corrections, suggestions and contributions are very welco
 - Code: MIT (see [`LICENSE`](LICENSE)).
 - Model data derived from the HRA 3D Reference Object Library: CC BY 4.0 (see [`repo/public/atlas-human/NOTICE.md`](repo/public/atlas-human/NOTICE.md)). Cite: Börner K, et al. *Nat Methods* 2025;22:845–860. doi:10.1038/s41592-024-02563-5.
 - Visible Human Project, U.S. National Library of Medicine.
+- Images: each keeps its own licence (CC BY, CC BY-SA, CC0 or public domain), listed with its source and author in
+  [`viewer/assets/atlas/CREDITS.md`](viewer/assets/atlas/CREDITS.md) and
+  [`viewer/assets/histology/CREDITS.md`](viewer/assets/histology/CREDITS.md). The MIT licence does not cover them; reuse each
+  image under its own terms (CC BY-SA images must be shared under the same licence).
 - Narration and page text are in my own words, paraphrased from open sources (StatPearls CC BY 4.0, university histology notes, Human Protein Atlas) with credit.

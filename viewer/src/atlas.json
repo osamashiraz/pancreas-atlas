@@ -827,7 +827,7 @@
     "who": "Alcohol is by far the commonest cause; mostly middle-aged men; up to 25% have a genetic basis.",
     "gross": "Hard, shrunken gland with an irregular outline, dilated ducts and calcified concretions; duct stones in about half.",
     "molecular": "Inherited risk through PRSS1, SPINK1, CFTR, CASR, CTRC and CPA1.",
-    "outlook": "Mortality 50% at 20–25 years; diabetes is common in long-standing disease; pseudocysts in about 10%. Pancreatic cancer risk about 12-fold (pooled), about 69-fold in hereditary pancreatitis (25–40% lifetime risk by age 70)."
+    "outlook": "Mortality 50% at 20–25 years; diabetes is common in long-standing disease; pseudocysts in about 10%. Pancreatic cancer risk about 12-fold (pooled; part of the early excess is undiagnosed cancer), about 69-fold in hereditary pancreatitis, older series (25–40% lifetime risk by age 70)."
    },
    "mimics": [
     {
@@ -1526,7 +1526,7 @@
      "src": "atlas/pda-well-1.jpg",
      "w": 700,
      "h": 527,
-     "caption": "Well-formed glands with open lumina in desmoplastic stroma. The uploader does not state a grade; chosen for its well-formed glands.",
+     "caption": "Well-formed glands with open lumina in desmoplastic stroma. The nuclei in this field are enlarged and atypical, a reminder that grading goes by the worst area; the uploader does not state a grade.",
      "credit": "KGH, via Wikimedia Commons",
      "licence": "CC BY-SA 3.0",
      "mag": "H&E",
@@ -1550,11 +1550,11 @@
     "Glands placed haphazardly, the lobular pattern gone",
     "A gland lying next to a muscular artery"
    ],
-   "remember": "The cells can look bland: it is the position of the glands, not their nuclei, that gives it away.",
+   "remember": "Well-differentiated PDA is recognised by the haphazard glands in scar-like stroma, not by bland nuclei; atypia may still be present, and grade goes by the worst area.",
    "features": {
     "architecture": "Haphazard glands and duct-like structures; lobular layout lost; some glands incomplete; glands beside muscular arteries.",
     "cells": "Cuboidal or columnar, often with mucin in the cytoplasm.",
-    "nuclei": "Relatively uniform; can be quite bland.",
+    "nuclei": "Relatively uniform in the best areas, but atypia is common, as in the image here; grade by the worst area.",
     "mitoses": "Fewer than in moderately differentiated tumours.",
     "mucin": "Present: the cells form glands and secrete mucin.",
     "stroma": "Dense desmoplastic stroma."
@@ -2873,8 +2873,8 @@
    "remember": "The closer the genetics, the closer the disease: endogenous, physiological mutant Kras reproduces it, while older overexpression models did not.",
    "vsHuman": {
     "like": [
-     "KC mice show the full human PanIN grade range, and PanINs behave as true precursors that progress on their own to invasive cancer (Hingorani 2003).",
-     "KPC tumours reproduce the clinical picture, histology and genetics of human PDA, and metastasise to the same sites — liver, lung, diaphragm and adrenal (Hingorani 2005).",
+     "KC mice show the full human PanIN grade range, and PanINs behave as true precursors; a minority progress to invasive cancer, usually after a long latency or with inflammation or a second hit (Hingorani 2003).",
+     "KPC tumours closely resemble human PDA in histology, desmoplastic stroma and course, and metastasise to the same sites — liver, lung, diaphragm and adrenal (Hingorani 2005).",
      "KPC cancers carry chromosomal instability — non-reciprocal translocations and aneuploidy — a hallmark of human epithelial cancer (Hingorani 2005).",
      "Kras with Smad4 (Dpc4) loss gives cystic, mucinous tumours of the body and tail that resemble human mucinous cystic neoplasms — a separate route to cancer (Izeradjene 2007).",
      "The tumours are stroma-rich (desmoplastic), as in people."
@@ -2941,7 +2941,7 @@
     "A pale islet among them",
     "A thin-walled duct"
    ],
-   "remember": "A lox-stop allele does nothing without Cre, and Cre alone does nothing: both controls keep a normal pancreas.",
+   "remember": "A lox-stop allele does nothing without Cre; Cre alone, or tamoxifen alone in CreER lines, should leave the pancreas near-normal, but both are still run as controls because some Cre lines and tamoxifen can cause mild, transient changes.",
    "features": {
     "architecture": "Closely packed acini with islets and ducts.",
     "cells": "Pyramidal acinar cells, basal nuclei, apical granules."
@@ -3183,7 +3183,7 @@
    ],
    "id": "mouse-kpc",
    "name": "KPC",
-   "aka": "LSL-KrasG12D; LSL-Trp53R172H; Pdx1-Cre",
+   "aka": "LSL-KrasG12D; LSL-Trp53R172H/+; Pdx1-Cre (mouse R172H is equivalent to human TP53 R175H)",
    "line": "Mutant Kras with mutant Trp53: PanIN within weeks, then invasive, widely metastatic ductal carcinoma.",
    "glance": [
     "Irregular glands with open lumina",
@@ -3457,14 +3457,14 @@
    "id": "mouse-kic",
    "name": "KIC",
    "aka": "Ptf1a (p48)-Cre; LSL-KrasG12D; Ink4a/Arf flox/flox",
-   "line": "Mutant Kras with both Ink4a copies removed: the fastest of these models, tumours well differentiated and stroma-rich.",
+   "line": "Mutant Kras with both Ink4a copies removed: the fastest of these models, well-differentiated and stroma-rich in this series (Ma and Saiyin 2017); the original Pdx1-Cre KIC (Aguirre 2003) gave poorly differentiated, often sarcomatoid tumours.",
    "glance": [
     "Irregular glands with open lumina",
     "Dense pink (desmoplastic) stroma between them"
    ],
    "remember": "No Trp53 mutation, but the floxed Ink4a/Arf locus also removes Arf, which weakens p53 signalling; Kras-driven lesions become carcinoma within about two months.",
    "features": {
-    "architecture": "Well-differentiated carcinoma: tumour cells as ducts in dense stroma."
+    "architecture": "Well-differentiated carcinoma in this series: tumour cells as ducts in dense stroma."
    },
    "facts": {
     "outlook": "Mean survival 62 days."

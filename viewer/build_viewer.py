@@ -60,7 +60,9 @@ def main():
         'pda-metastasis-spread': 'pda-metastasis-spread-anima/pda-metastasis-spread.html',
         'pancreatitis-mechanism': 'pancreatitis-mechanism-anima/pancreatitis-mechanism.html',
     }
-    for old in figs_dst.glob('*.html'): old.unlink()
+    # Figure sources are kept outside git; without them, keep the figures already in dist/ instead of deleting them.
+    if any((figsrc / rel).exists() for rel in FIGS.values()):
+        for old in figs_dst.glob('*.html'): old.unlink()
     # When embedded in the app (viewer/src/figure-embed.html): hide the "Fig n" label, fold the caption and Sources into a
     # closed dropdown, fix doubled list numbers, name hovered parts beside the pointer, and cap the drawing's height.
     inject = (HERE / 'src' / 'figure-embed.html').read_text()
