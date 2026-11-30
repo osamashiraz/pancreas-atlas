@@ -57,19 +57,24 @@ def main():
         'panin-pda-progression': 'PanIN-PDA progression model/panin-pda-progression.html',
         'kras-signaling-pda': 'kras-signaling-pda-anima/kras-signaling-pda.html',
         'pda-tumor-microenvironment': 'pda-tumor-microenvironment-anima/pda-tumor-microenvironment.html',
-        'pda-metastasis-spread': 'pda-metastasis-spread-anima/pda-metastasis-spread.html',
+        'pda-metastasis-map': 'pda-metastasis-spread-figure/pda-metastasis-map.html',
         'pancreatitis-mechanism': 'pancreatitis-mechanism-anima/pancreatitis-mechanism.html',
     }
+    WIDGETS = {'pda-metastasis-map'}
     # Figure sources are kept outside git; without them, keep the figures already in dist/ instead of deleting them.
+    # Remove only retired figures (not in FIGS) and those about to be rewritten, so a partial figures/ folder keeps the rest.
     if any((figsrc / rel).exists() for rel in FIGS.values()):
-        for old in figs_dst.glob('*.html'): old.unlink()
+        for old in figs_dst.glob('*.html'):
+            if old.stem not in FIGS or (figsrc / FIGS[old.stem]).exists(): old.unlink()
     # When embedded in the app (viewer/src/figure-embed.html): hide the "Fig n" label, fold the caption and Sources into a
     # closed dropdown, fix doubled list numbers, name hovered parts beside the pointer, and cap the drawing's height.
     inject = (HERE / 'src' / 'figure-embed.html').read_text()
     for fid, rel in FIGS.items():
         srcf = figsrc / rel
         if srcf.exists():
-            html = srcf.read_text().replace('</body>', inject + '</body>')
+            html = srcf.read_text()
+            # Data widgets carry their own sources fold, theme and height messages; only anima figures get the wrapper.
+            if fid not in WIDGETS: html = html.replace('</body>', inject + '</body>')
             (figs_dst / (fid + '.html')).write_text(html)
         else: print(f'  (process figure missing, skipped: {rel})')
     print(f'{out}: {len(t) / 1e6:.2f} MB')

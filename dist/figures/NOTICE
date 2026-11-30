@@ -1,0 +1,9 @@
+pda-metastasis-map.html contains third-party material under its own licence:
+
+- Body figures: EMBL-EBI Expression Atlas anatomograms, @ebi-gene-expression-group/anatomogram 2.4.0,
+  https://www.npmjs.com/package/@ebi-gene-expression-group/anatomogram, Apache License 2.0 (full text in
+  LICENSE-APACHE-2.0.txt beside this file). Shapes unchanged; the Expression Atlas logo link removed.
+- Data: MSK-MET, Nguyen B, Fong C, et al. Cell 2022;185:563-575, doi:10.1016/j.cell.2022.01.003.
+  Patient-level data CC BY 4.0, Zenodo doi:10.5281/zenodo.5801902.
+
+Everything else in this folder is under the MIT licence in LICENSE.

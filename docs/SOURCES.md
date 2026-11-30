@@ -58,3 +58,7 @@
 - Hegyi P, Petersen OH. The exocrine pancreas: the acinar-ductal tango in physiology and pathophysiology. Rev Physiol Biochem Pharmacol 2013;165:1-30 (read in full)
 - Brereton MF et al. 2015 (above) also reviews Grube and Bohn 1983: human delta-cell processes up to 22 µm, rounded delta cells 10-16 µm.
 - Unverified (to check): Standring S, ed. Gray's Anatomy, 42nd ed., 2021.
+- Nguyen B, Fong C, Luthra A, et al. Genomic characterization of metastatic patterns from prospective clinical sequencing of 25,000 patients. Cell 2022;185:563-75. doi:10.1016/j.cell.2022.01.003 (MSK-MET; per-organ shares and genomic findings in the PDA metastasis map; data CC BY 4.0, doi:10.5281/zenodo.5801902; genomic numbers checked against the author manuscript, PMC9147702)
+- Miwa T, Takahashi M, Hayashi T, et al. Exceptional long-term survival after resection of metachronous liver and lung metastases following surgery for pancreatic cancer: a case report. Surg Case Rep 2026. doi:10.70352/scrj.cr.26-0115 (lung metastasis H&E, CC BY 4.0)
+- Perineural invasion rate: Selvaggi F, Bannone E, et al. Surg Open Sci 2025. doi:10.1016/j.sopen.2025.02.007 (about 70%, up to 100%); Lovecek M, et al. United European Gastroenterol J 2025. doi:10.1002/ueg2.70118 (60-100% in histological studies, table 1; CC BY); Bapat AA, Hostetter G, Von Hoff DD, Han H. Nat Rev Cancer 2011;11:695-707. doi:10.1038/nrc3131
+- EMBL-EBI Expression Atlas anatomograms, @ebi-gene-expression-group/anatomogram 2.4.0, Apache-2.0 (body figures in the PDA metastasis map)

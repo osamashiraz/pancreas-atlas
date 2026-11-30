@@ -1,0 +1,35 @@
+[
+ {
+  "slug": "lung-metastasis",
+  "file": "lung/scr-12-01-26-0115-g006.jpg",
+  "width": 752,
+  "height": 474,
+  "shows": "Lung metastasis of pancreatic ductal adenocarcinoma: atypical glandular epithelium in acinar and papillary patterns replacing alveoli, H&E",
+  "magnification": "scale bar 100 µm",
+  "species": "human",
+  "stain": "H&E",
+  "figure": "Fig. 6B",
+  "crop": [
+   0.375,
+   0.08,
+   1,
+   1
+  ],
+  "quality": 3,
+  "notes": "Panel B cropped from a two-panel figure (panel A is a gross photograph); panel label B cropped off; panel about 470 px wide at the PMC resolution. Same IHC profile in pancreatic, hepatic and pulmonary tumours (Fig. 7).",
+  "overlays": "scale bar at bottom right",
+  "source_page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13302268/",
+  "image_url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9471/13302268/2d30ecb2196b/scr-12-01-26-0115-g006.jpg",
+  "authors": "Miwa T, Takahashi M, Hayashi T, et al.",
+  "citation": "Exceptional Long-Term Survival after Resection of Metachronous Liver and Lung Metastases Following Surgery for Pancreatic Cancer: A Case Report. Surg Case Rep 2026. doi:10.70352/scrj.cr.26-0115. PMCID PMC13302268.",
+  "licence": "CC BY 4.0",
+  "licence_evidence": "Article page: \"This article is licensed under a Creative Commons Attribution 4.0 International License.\" Read on the PMC page on 2026-11-29.",
+  "caption_from_source": "Histopathological findings (hematoxylin-eosin staining) showing atypical glandular epithelium proliferating in an acinar or papillary pattern with an alveolar-replacing growth. The tumor cells were tall columnar with nuclear enlargement and anisokaryosis; these findings were consistent with metastasis from the primary pancreatic ductal adenocarcinoma. Scale bar: 100 μm.",
+  "sha256_original": "2bab563d5e22ef43b46ee31eba8f1c2ff875dc787ec8f5968bc667057364f0a9",
+  "sha256_output": {
+   "lung-metastasis-1.jpg": "c28122f7eea8d020868bbada7b7245822c4ac6e805e460b6992b4f0bd23e46d7",
+   "t-lung-metastasis-1.jpg": "40b5922d034f8c68fd13794b4026c404a355adbae52aa57f1c2eb0efac4d1ef2"
+  },
+  "prepared_by": "viewer/assets/atlas/provenance/add_images.py with additions-metastasis.py (crops, resizes and writes the thumbnail)"
+ }
+]

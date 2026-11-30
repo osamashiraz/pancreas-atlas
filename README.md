@@ -35,11 +35,12 @@ Understanding the biology and pathology of the pancreas has directly improved my
 
 Watch the [video](https://osamashiraz.github.io/pancreas-atlas/video/pancreas-atlas-showcase.mp4) for a tour. The bar at the top left switches pages; the button at the top right switches between light and dark themes.
 
-- **Atlas**: 51 entries with 79 openly licensed H&E images, from the normal gland to PDA and its look-alikes, with pins, side by side comparison, a features table and a quiz.
+- **Atlas**: 52 entries with 80 openly licensed H&E images, from the normal gland to PDA and its look-alikes, with pins, side by side comparison, a features table and a quiz.
 - **Pancreas**: the organ, its exocrine tissue and islets, how it secretes, and each cell's job beside its H&E.
 - **Pancreatitis**: how the gland injures itself, from acute to chronic, with real H&E.
 - **PDA precursors**: the PanIN to PDA progression model, its genetic changes, KRAS, and PanIN vs IPMN vs MCN.
-- **PDA**: desmoplasia, grades and variants, and where PDA spreads.
+- **PDA**: the primary tumour: desmoplasia, grades and variants.
+- **PDA metastasis**: how often each organ is involved (an interactive body map from MSK-MET), how the cancer leaves the gland, and metastases in H&E.
 - **Interactive 3D model** (button on the Pancreas page): zoom from the whole organ to one cell, at true scale, in H&E or cell-type colours, with a 16-step narrated journey.
 
 Each page and the 3D model are described in full in [`docs/GUIDE.md`](docs/GUIDE.md).
@@ -48,7 +49,7 @@ Each page and the 3D model are described in full in [`docs/GUIDE.md`](docs/GUIDE
 
 1. **Pancreas**: the organ, then exocrine tissue and islets, then each cell's job beside its H&E.
 2. **Atlas → Normal pancreas**: learn the normal patterns with the pins on.
-3. **Pancreatitis**, then **PDA precursors**, then **PDA**, following the disease from injury to invasion.
+3. **Pancreatitis**, then **PDA precursors**, then **PDA**, then **PDA metastasis**, following the disease from injury to invasion and spread.
 4. Back to the **Atlas** for look-alikes (side by side) and the **quiz** to test yourself.
 5. The **3D model** and its journey, whenever you want to see how the scales fit together.
 

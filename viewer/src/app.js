@@ -1260,7 +1260,7 @@ let fa, F, faCells, fc, Pc, I, fb, Pb, fk, Pk, fdu, Dseg, Da, Db, D, Dax, dCells
       survival: 'With invasive cancer, after resection: about 31% at 5 years in pooled series (Beger 4th ed.); single-centre series report up to about 63% (Hingorani 2007).' },
     pda: { name: 'Ductal adenocarcinoma', full: 'Pancreatic ductal adenocarcinoma (PDA)', color: '--pda',
       where: 'Head about 60%, body 15%, tail 5%, diffuse 20% (Robbins 9th ed.). Head tumours block the bile duct; body and tail tumours are silent, larger and more often spread when found (Beger 4th ed., ch. 137).', size: 'A hard, grey-white, ill-defined mass (drawn about 3 cm; size not sourced).',
-      text: 'Malignant glands, poorly formed and lined by pleomorphic cuboidal to columnar cells, infiltrate an intense desmoplastic stroma laid down by activated stellate cells. Invasion along nerves is found in practically every case and tracks with pain; vessels are often invaded. Upstream of the tumour the ducts dilate and the gland atrophies. Genes: KRAS about 90–95%, CDKN2A about 90–95% (inactivated), TP53 about 70–75%, SMAD4 about 55%. At diagnosis 15–20% are resectable, 30–40% locally advanced and 40–50% have spread, chiefly to the liver, then the peritoneum and lung (Robbins 9th ed., ch. 19; Beger 4th ed., ch. 119, 125, 130, 134).',
+      text: 'Malignant glands, poorly formed and lined by pleomorphic cuboidal to columnar cells, infiltrate an intense desmoplastic stroma laid down by activated stellate cells. Invasion along nerves is found in most cases (60–100% in histological studies) and tracks with pain; vessels are often invaded. Upstream of the tumour the ducts dilate and the gland atrophies. Genes: KRAS about 90–95%, CDKN2A about 90–95% (inactivated), TP53 about 70–75%, SMAD4 about 55%. At diagnosis 15–20% are resectable, 30–40% locally advanced and 40–50% have spread, chiefly to the liver, then the peritoneum and lung (Robbins 9th ed., ch. 19; Beger 4th ed., ch. 119, 125, 130, 134; perineural rate: Lovecek et al. 2025, UEG J).',
       survival: 'Five-year survival about 10% overall (39% localized, 13% regional, 3% distant); 15–25% after resection (Beger 4th ed.); older data under 5% (Robbins 9th ed.).',
       source: 'Robbins 9th ed. ch. 19 (pp. 892-894); Beger 4th ed. ch. 119, 125, 128, 130, 134, 137; Hingorani 2007. Text in our own words. Placement and sizes on the organ are simulated, by rule.' },
     pdaSpread: { name: 'Spread', full: 'Where PDA spreads', color: '--pda', where: 'Upstream ducts, bile duct, regional lymph nodes, liver', size: 'Illustrative', text: '', survival: '' },
@@ -1467,11 +1467,11 @@ let fa, F, faCells, fc, Pc, I, fb, Pb, fk, Pk, fdu, Dseg, Da, Db, D, Dax, dCells
         marks: [[0.3, 0.25, 'Pleomorphic nuclei', 0, 2], [0.62, 0.55, 'Gland lumen with debris', 0, 6]] },
         { img: 'pda-stroma', w: 1200, h: 214, credit: 'Wang LM, Silva MA, D’Costa Z, et al. Oncotarget 2016;7:4183-94 (CC BY 3.0), via Wikimedia Commons; H&E row cropped: loose, moderate and dense desmoplastic stroma.',
         marks: [[0.52, 0.55, 'Desmoplastic stroma', 0, 3]] }],
-      key: ['Malignant glands: poorly formed, irregular and angulated, some incomplete, haphazardly placed.', 'Lined by pleomorphic cuboidal to columnar cells with large, dark nuclei.', 'Dense desmoplastic stroma, made by activated stellate cells (cancer-associated fibroblasts); it can make up most of the tumour.', 'Perineural invasion: glands inside or round nerves, in practically every case; it tracks with pain.', 'Vascular invasion: tumour in a vein.', 'Necrotic debris in a gland’s lumen.', 'Islets can survive among the tumour.'],
+      key: ['Malignant glands: poorly formed, irregular and angulated, some incomplete, haphazardly placed.', 'Lined by pleomorphic cuboidal to columnar cells with large, dark nuclei.', 'Dense desmoplastic stroma, made by activated stellate cells (cancer-associated fibroblasts); it can make up most of the tumour.', 'Perineural invasion: glands inside or round nerves, in most cases (60–100%); it tracks with pain.', 'Vascular invasion: tumour in a vein.', 'Necrotic debris in a gland’s lumen.', 'Islets can survive among the tumour.'],
       unique: ['Desmoplasia: more scar than tumour cells, which makes biopsy hard.', 'Spreads early along nerves and into vessels; most in the head, blocking the bile duct (jaundice) and the main duct (the double duct sign).', 'Genes: KRAS (over 90%), CDKN2A, TP53, SMAD4.', 'Most often from PanIN; sometimes from IPMN or MCN (with a better outcome).'],
       compare: { title: 'PDA by location', cols: ['Head', 'Body', 'Tail'], on: 1, src: 'Robbins 9th ed. ch. 19 (p. 893); Beger 4th ed. ch. 137 (p. 1063).',
         rows: [['Share of cases', 'About 60%', 'About 15%', 'About 5% (diffuse 20%)'], ['First sign', 'Painless jaundice: the bile duct is blocked', 'Pain from the coeliac plexus', 'Late; silent'], ['Over 4 cm when found', '21%', '40%', '51%'], ['Spread when found', '42%', '69%', '84%']] },
-      sources: 'Robbins and Cotran, 9th ed., ch. 19 (pp. 892-894); Beger HG et al., The Pancreas, 4th ed., 2023, ch. 119, 125, 128, 130, 134, 137.' },
+      sources: 'Robbins and Cotran, 9th ed., ch. 19 (pp. 892-894); Beger HG et al., The Pancreas, 4th ed., 2023, ch. 119, 125, 128, 130, 134, 137; perineural invasion rate: Selvaggi et al. 2025, Surg Open Sci; Lovecek et al. 2025, United European Gastroenterol J (table 1).' },
   };
   // The panel's text: the first sentence at a glance, the rest folded under "More".
   function setInfo(text) { const m = /^(.{40,}?[.!?])\s+(.+)$/s.exec(text || ''), el = $('info');
@@ -1503,7 +1503,7 @@ let fa, F, faCells, fc, Pc, I, fb, Pb, fk, Pk, fdu, Dseg, Da, Db, D, Dax, dCells
     box.querySelector('.hclose').addEventListener('click', () => exitLesion()); box.scrollTop = 0;
   }
   function setMode(m) {
-    if (m === MODE || !['pancreas', 'precursors', 'pancreatitis', 'pda', 'atlas', 'overview'].includes(m)) return;
+    if (m === MODE || !['pancreas', 'precursors', 'pancreatitis', 'pda', 'metastasis', 'atlas', 'overview'].includes(m)) return;
     if (LES.view) exitLesion(true);
     if (m !== 'pancreas') stopTour();   // the journey belongs to the 3D view
     MODE = m; document.body.dataset.mode = m; if (splitOn) setSplit(false);
@@ -1668,7 +1668,7 @@ let fa, F, faCells, fc, Pc, I, fb, Pb, fk, Pk, fdu, Dseg, Da, Db, D, Dax, dCells
     drawLabels(null, 0); renderer.setViewport(UI.x, 0, UI.w, UI.h); renderer.setScissor(UI.x, 0, UI.w, UI.h); renderer.clear();
   }
   // The non-3D tabs: figures with their histology beside them.
-  const FLAT = ['overview', 'pancreatitis', 'precursors', 'pda'];
+  const FLAT = ['overview', 'pancreatitis', 'precursors', 'pda', 'metastasis'];
   // ---------- Process illustrations: interactive anima figures shipped in dist/figures, opened in an iframe ----------
   const FIG_BASE = 'figures/';
   const FIGURES = [
@@ -1681,7 +1681,7 @@ let fa, F, faCells, fc, Pc, I, fb, Pb, fk, Pk, fdu, Dseg, Da, Db, D, Dax, dCells
     { id: 'panin-pda-progression', title: 'PanIN → PDA progression', blurb: 'Normal → ADM → PanIN → invasive cancer, with the driver genes.', group: 'dis', tabs: ['precursors'], groups: ['precursors', 'repair'], lesions: ['panin', 'ipmn', 'mcn'] },
     { id: 'kras-signaling-pda', title: 'KRAS: the PDA driver', blurb: 'The GDP/GTP switch stuck ON, and its two effector arms.', group: 'dis', tabs: ['pda'], groups: ['pda', 'variants'], lesions: ['pda'] },
     { id: 'pda-tumor-microenvironment', title: 'PDA tumour microenvironment', blurb: 'Desmoplastic stroma, CAFs and immune exclusion as the lesion grows.', group: 'dis', tabs: ['pda'], groups: ['pda', 'variants'], lesions: ['pda'] },
-    { id: 'pda-metastasis-spread', title: 'Where PDA spreads', blurb: 'Liver first, then peritoneum, lung and nodes.', group: 'dis', tabs: ['pda'], groups: ['spread', 'pda'], lesions: ['pda'] },
+    { id: 'pda-metastasis-map', title: 'Where PDA spreads, organ by organ', blurb: 'How often each organ is involved in metastatic PDA (MSK-MET).', group: 'dis', tabs: ['metastasis'], groups: ['spread'], lesions: ['pda'] },
     { id: 'pancreatitis-mechanism', title: 'Pancreatitis mechanism', blurb: 'Premature trypsin activation → injury → fibrosis → cancer risk.', group: 'dis', tabs: ['pancreatitis'], groups: ['pancreatitis', 'repair'], lesions: ['acute', 'chronic'] },
   ];
   const figsForGroup = (g) => FIGURES.filter((f) => f.groups && f.groups.includes(g));
@@ -1690,13 +1690,17 @@ let fa, F, faCells, fc, Pc, I, fb, Pb, fk, Pk, fdu, Dseg, Da, Db, D, Dax, dCells
   function openFigure(id) { const f = FIGURES.find((x) => x.id === id); if (!f) return; const fb = $('figbox'); fb.querySelector('iframe').src = FIG_BASE + id + '.html'; fb.querySelector('.figtitle').textContent = f.title; fb.hidden = false; }
   function closeFigure() { const fb = $('figbox'); if (fb.hidden) return; fb.hidden = true; fb.querySelector('iframe').src = 'about:blank'; }
   document.addEventListener('click', (ev) => { const b = ev.target.closest('[data-fig]'); if (b) { ev.preventDefault(); openFigure(b.dataset.fig); } });
-  addEventListener('message', (ev) => { const h = ev.data && ev.data.figH; if (!h) return;
+  addEventListener('message', (ev) => { const d = ev.data || {};
+    if (d.pzThemeQuery && ev.source) { ev.source.postMessage({ pzTheme: document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light' }, '*'); return; }
+    if (typeof d.pzGo === 'string' && d.pzGo.startsWith('atlas=')) { const id = d.pzGo.slice(6); if (AT_BY[id]) { setMode('atlas'); atlasOpen(id); } return; }
+    const h = d.figH; if (!h) return;
     document.querySelectorAll('.figembed iframe').forEach((f) => { if (f.contentWindow === ev.source) f.style.height = Math.ceil(h) + 'px'; }); });
   $('figbox').addEventListener('click', (ev) => { if (ev.target.closest('iframe')) return; closeFigure(); });
   const FLAT_HEAD = { overview: ['The pancreas', 'The gland and its building blocks. Pick a structure to see its histology; for the interactive model use the 3D tab.'],
     pancreatitis: ['Pancreatitis', 'Inflammation of the gland. Pick acute or chronic for the histology.'],
     precursors: ['Precursors of pancreatic cancer', 'The lesions that can precede ductal adenocarcinoma, where each arises. Pick one for its histology.'],
-    pda: ['Pancreatic ductal adenocarcinoma', 'The common pancreatic cancer and how it spreads. Pick one for its histology.'] };
+    pda: ['Pancreatic ductal adenocarcinoma', 'The common pancreatic cancer in the gland itself: its stroma, grade and variants. Pick one for its histology.'],
+    metastasis: ['PDA metastasis', 'Where the cancer goes once it leaves the pancreas, how often each organ is involved, and what the spread looks like under the microscope.'] };
   // ---------- structured flat pages: embedded figures + histology + comparisons ----------
   const entryImg = (e) => { if (!e) return ''; if (e.thumb) return e.thumb; const im = e.images && e.images[0]; return im ? atSrc(im) : ''; };
   const groupEntryIds = (gk) => ATLAS_DATA.entries.filter((e) => e.group === gk).map((e) => e.id);
@@ -1763,6 +1767,17 @@ let fa, F, faCells, fc, Pc, I, fb, Pb, fk, Pk, fdu, Dseg, Da, Db, D, Dax, dCells
         + precursorMap()
         + lesionCards(['panin', 'ipmn', 'mcn'])
         + caveats(['Most PanINs and pancreatic cysts never become cancer.', 'IPMN and MCN are not steps on the PanIN pathway — they are parallel precursors.', 'Many pancreatic cysts (serous cystadenoma, pseudocyst) are benign.']);
+    } else if (MODE === 'metastasis') {
+      body = `<div class="abar"><h2>${esc(head[0])}</h2></div><p class="intro">${esc(head[1])}</p>`
+        + callout('The primary tumour is on the PDA tab.', 'pda', 'Back to PDA')
+        + secHd('How often each organ is involved', 'Share of people with metastatic PDA whose cancer reached each organ, over the whole course of disease. One cancer centre, people whose tumours were sequenced (MSK-MET). Click an organ for its numbers.')
+        + embedFig('pda-metastasis-map', 900)
+        + secHd('How it leaves the gland', 'Along nerves and into veins. Click a picture for its features.')
+        + histoCards(['perineural-invasion', 'vascular-invasion'])
+        + secHd('What it looks like where it lands', 'The same gland-forming cancer, in another organ.')
+        + histoCards(['lymph-node-metastasis', 'lung-metastasis'])
+        + `<p class="orgnote">The liver, the commonest site, has a photograph of a cut liver in the Atlas but no open H&amp;E yet. <button type="button" class="linkish" data-flat-entry="liver-metastasis">Liver metastasis &#9656;</button></p>`
+        + caveats(['These shares come from one cancer centre, over the whole course of disease; they are not the chance of spread at diagnosis.', 'A site with a low share can still matter for one person.', 'A metastasis keeps the look of PDA, so the pathologist compares it with the primary.']);
     } else {
       body = `<div class="abar"><h2>${esc(head[0])}</h2></div><p class="intro">${esc(head[1])}</p>`
         + driverChips()
@@ -1772,8 +1787,7 @@ let fa, F, faCells, fc, Pc, I, fb, Pb, fk, Pk, fdu, Dseg, Da, Db, D, Dax, dCells
         + secHd('Grade and histological variants', 'Grade = how gland-like the tumour is (judged on the glands, not the stroma); it is not stage. Variants are rare.')
         + oneRow(lesionCards(['pda']), histoCards(groupEntryIds('pda')))
         + `<details class="caveats"><summary>Histological variants (rare) and separate tumour types</summary><p class="src">Variants such as adenosquamous and colloid are uncommon. Acinar cell carcinoma and neuroendocrine tumours are <b>separate tumour types, not PDA</b>.</p>${histoCards(groupEntryIds('variants'))}</details>`
-        + secHd('Where it spreads', 'Liver most common, then peritoneum and lung; about half are metastatic at diagnosis.')
-        + embedFig('pda-metastasis-spread', 760)
+        + callout('How the cancer leaves the gland, and where it goes.', 'metastasis', 'See PDA metastasis')
         + caveats(['A PanIN-to-PDA arrow shows a typical order, not inevitability.', 'Grade (differentiation) is not stage.', 'Stroma is heterogeneous and not purely tumour-promoting.']);
     }
     box.innerHTML = `<div class="flatpage">${body}</div>`;
@@ -1805,7 +1819,7 @@ let fa, F, faCells, fc, Pc, I, fb, Pb, fk, Pk, fdu, Dseg, Da, Db, D, Dax, dCells
     if (q.get('stain') === 'if') document.querySelector('[data-stain=if]').click();
     if (q.has('pancreas')) { setMode('overview'); return; }
     if (q.has('atlas')) { setMode('atlas'); if (ATLAS_DATA.groups.some((g) => g.key === q.get('group'))) AT.group = q.get('group'); atlasOpen(q.get('atlas')); return; }
-    if (MODE_PARTS[q.get('mode')]) { setMode(q.get('mode')); if (LESION_VIEWS[q.get('lesion')]) enterLesion(q.get('lesion')); return; } else if (MODE !== 'pancreas' || !document.body.dataset.mode) { if (!document.body.dataset.mode) MODE = ''; setMode('pancreas'); }   // a fresh 3D link must still light the Pancreas tab
+    if (MODE_PARTS[q.get('mode')] || FLAT.includes(q.get('mode'))) { setMode(q.get('mode')); if (LESION_VIEWS[q.get('lesion')]) enterLesion(q.get('lesion')); return; } else if (MODE !== 'pancreas' || !document.body.dataset.mode) { if (!document.body.dataset.mode) MODE = ''; setMode('pancreas'); }   // a fresh 3D link must still light the Pancreas tab
     if (q.get('disease')) setDisease(q.get('disease'));
     if (v && v[0] !== 'organ') { const [lvl, br, kind] = v; setIsletKind(kind); if (br) document.querySelectorAll('[data-branch]').forEach((x) => x.setAttribute('aria-pressed', String(x.dataset.branch === br))); flyTo(stopFor(lvl, br), br, MODE_OF[lvl]); } }
   // Light theme by default; the switch at the top flips to dark and remembers the choice. The 3D tissue colours are the
@@ -1814,7 +1828,8 @@ let fa, F, faCells, fc, Pc, I, fb, Pb, fk, Pk, fdu, Dseg, Da, Db, D, Dax, dCells
     b.textContent = dark ? '☀ Light' : '☾ Dark'; b.title = dark ? 'Switch to the light theme' : 'Switch to the dark theme'; b.setAttribute('aria-pressed', String(dark)); }
   $('themebtn').addEventListener('click', () => { const dark = document.documentElement.dataset.theme !== 'dark';
     if (dark) document.documentElement.dataset.theme = 'dark'; else delete document.documentElement.dataset.theme;
-    try { localStorage.setItem('pz-theme', dark ? 'dark' : 'light'); } catch (e) { /* storage may be unavailable */ } showTheme(); });
+    try { localStorage.setItem('pz-theme', dark ? 'dark' : 'light'); } catch (e) { /* storage may be unavailable */ } showTheme();
+    document.querySelectorAll('iframe').forEach((f) => { try { f.contentWindow.postMessage({ pzTheme: dark ? 'dark' : 'light' }, '*'); } catch (e) { /* not loaded */ } }); });
   showTheme();
   buildOrgan().then(() => { camera.position.set(0, 0.25, 1).normalize().multiplyScalar(STOPS.organ); controls.target.set(0, 0, 0); controls.update(); $('status').style.display = 'none'; renderer.setAnimationLoop(frame); readHash(START_HASH); hashReady = true; if (!START_HASH) setMode('atlas'); window.addEventListener('hashchange', () => readHash()); })
     .catch((e) => { $('status').textContent = 'The organ could not be read: ' + e; });

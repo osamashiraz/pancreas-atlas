@@ -2,11 +2,11 @@
 
 This guide describes each page and the 3D model in more detail than the [README](../README.md). For a quick look, watch the [one-minute tour](https://osamashiraz.github.io/pancreas-atlas/video/pancreas-atlas-showcase.mp4) or [open the tool](https://osamashiraz.github.io/pancreas-atlas/).
 
-## The five pages
+## The six pages
 
-The bar at the top left switches between five pages. The button at the top right switches between the light theme (the default) and a dark theme.
+The bar at the top left switches between six pages. The button at the top right switches between the light theme (the default) and a dark theme.
 
-**Atlas.** This is a gallery of 51 entries in ten groups, with 79 openly licensed images: normal pancreas, injury and repair, pancreatitis, cysts, precursor lesions, PDA by grade, its variants, how it spreads, the other tumours it is mistaken for, and mouse models by genotype. Each entry gives a one-line description, numbered "look for" points (pinned on the picture where they can be seen), and one line to remember. Eight entries have no open image yet. Folds below hold the features under the microscope, look-alikes, facts and sources with page numbers. Further tools: a **side by side** comparison with a look-alike, a **progression** strip with the genetic changes, a **features table** and a **quiz**. Entries can be linked, e.g. [`#atlas=pda-poor`](https://osamashiraz.github.io/pancreas-atlas/#atlas=pda-poor).
+**Atlas.** This is a gallery of 52 entries in ten groups, with 80 openly licensed images: normal pancreas, injury and repair, pancreatitis, cysts, precursor lesions, PDA by grade, its variants, how it spreads, the other tumours it is mistaken for, and mouse models by genotype. Each entry gives a one-line description, numbered "look for" points (pinned on the picture where they can be seen), and one line to remember. Eight entries have no open image yet. Folds below hold the features under the microscope, look-alikes, facts and sources with page numbers. Further tools: a **side by side** comparison with a look-alike, a **progression** strip with the genetic changes, a **features table** and a **quiz**. Entries can be linked, e.g. [`#atlas=pda-poor`](https://osamashiraz.github.io/pancreas-atlas/#atlas=pda-poor).
 
 **Pancreas: organ to cell.** The page starts with the organ, its exocrine tissue and its islets. It then shows how the gland secretes: digestive juice into the duodenum, and hormones into the blood. Next come the H&E of each tissue (lobule, acini, ducts, islet). Last, each cell's job sits beside its H&E: enzyme secretion by acinar cells, bicarbonate by duct cells, and glucose control by the islet.
 
@@ -20,7 +20,9 @@ The bar at the top left switches between five pages. The button at the top right
 
 ![PDA precursors page: the PanIN to PDA progression model](images/tour-tab-precursors.jpg)
 
-**PDA.** The page opens with the hallmark of PDA, desmoplasia. A slider takes the tissue from an early PanIN among normal acini to invasive glands in dense collagen, with collapsed vessels and T cells held out. Then come grades and histological variants with their H&E, and finally where PDA spreads.
+**PDA.** The page opens with the hallmark of PDA, desmoplasia. A slider takes the tissue from an early PanIN among normal acini to invasive glands in dense collagen, with collapsed vessels and T cells held out. Then come grades and histological variants with their H&E. A link leads on to the metastasis page.
+
+**PDA metastasis.** A body map shows how often each organ is involved in people with metastatic PDA, from MSK-MET (Nguyen et al., *Cell* 2022; one cancer centre, sequenced tumours, the whole course of disease). Click an organ for its share, a 95% interval, a note on why it is involved and the genomic findings. A switch compares PDA with PanNET or with all cancers. Below the map come H&E of the routes out of the gland (along nerves, into veins) and of metastases where they land.
 
 ![PDA page: desmoplasia and the tumour microenvironment](images/tour-tab-pda.jpg)
 

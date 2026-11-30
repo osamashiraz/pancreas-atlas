@@ -2269,7 +2269,7 @@
    "id": "perineural-invasion",
    "group": "spread",
    "name": "Perineural invasion",
-   "line": "Malignant glands growing along and round a nerve: present in practically every ductal adenocarcinoma.",
+   "line": "Malignant glands growing along and round a nerve: present in most ductal adenocarcinomas.",
    "species": "human",
    "images": [
     {
@@ -2301,7 +2301,7 @@
     "architecture": "Tumour tracks along and round nerves, within the pancreas and beyond it."
    },
    "facts": {
-    "who": "Practically all ductal adenocarcinomas; 80% of adenosquamous carcinomas in one series.",
+    "who": "Most ductal adenocarcinomas: about 70% in one review, 60–100% across histological studies; 80% of adenosquamous carcinomas in one series.",
     "outlook": "May explain the pain (about 70% of patients) and gives the tumour a path out of the gland."
    },
    "mimics": [
@@ -2317,7 +2317,10 @@
    "sources": [
     "Beger et al. 2023, ch. 125, p. 958",
     "Beger et al. 2023, ch. 127, p. 983",
-    "Kardon et al. 2001, p. 449"
+    "Kardon et al. 2001, p. 449",
+    "Selvaggi et al. 2025, Surg Open Sci, doi:10.1016/j.sopen.2025.02.007",
+    "Lovecek et al. 2025, United European Gastroenterol J, doi:10.1002/ueg2.70118, table 1",
+    "Bapat et al. 2011, Nat Rev Cancer 11:695, doi:10.1038/nrc3131"
    ]
   },
   {
@@ -3516,6 +3519,59 @@
     "Izeradjene et al. 2007, Cancer Cell 11:229-43 (full text: Results and fig. 1)",
     "Hurwitz et al. 2023, Introduction and fig. 4"
    ]
+  },
+  {
+   "id": "lung-metastasis",
+   "group": "spread",
+   "name": "Lung metastasis",
+   "species": "human",
+   "line": "Glands of PDA growing in the lung; the lung is involved in about a quarter of people with metastatic PDA.",
+   "images": [
+    {
+     "src": "atlas/lung-metastasis-1.jpg",
+     "w": 470,
+     "h": 437,
+     "caption": "A lung metastasis of PDA: atypical glands and papillae replacing the air spaces. Scale bar 100 µm.",
+     "credit": "Miwa T et al. Surg Case Rep 2026, doi:10.70352/scrj.cr.26-0115, fig. 6B",
+     "licence": "CC BY 4.0",
+     "mag": "H&E",
+     "marks": [
+      [
+       0.51,
+       0.6,
+       1
+      ],
+      [
+       0.07,
+       0.4,
+       2
+      ],
+      [
+       0.68,
+       0.22,
+       3
+      ]
+     ]
+    }
+   ],
+   "glance": [
+    "Glands and papillae lined by tall tumour cells with large nuclei",
+    "A lung blood vessel full of red cells",
+    "Mucin and debris inside a gland"
+   ],
+   "remember": "A gland-forming tumour in the lung may be a lung primary or a metastasis; the pathologist compares it with the pancreatic tumour.",
+   "features": {
+    "cells": "Tall columnar cells with enlarged, unequal nuclei, in gland (acinar) and papillary patterns that grow along and replace the air spaces."
+   },
+   "facts": {
+    "where": "Lung in 26% of people with metastatic PDA in MSK-MET (one cancer centre, over the whole course of disease).",
+    "molecular": "In the case shown, the lung, liver and pancreatic tumours had the same staining profile (CK7 and MUC1 positive, CK20 and MUC2 negative)."
+   },
+   "sources": [
+    "Nguyen et al. 2022, Cell 185:563–575, fig. 1 (MSK-MET)",
+    "Miwa et al. 2026, Surg Case Rep, doi:10.70352/scrj.cr.26-0115, figs. 6–7"
+   ],
+   "thumb": "atlas/t-lung-metastasis-1.jpg"
   }
  ]
 }
