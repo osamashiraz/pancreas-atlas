@@ -22,7 +22,7 @@ The bar at the top left switches between six pages. The button at the top right 
 
 **PDA.** The page opens with the hallmark of PDA, desmoplasia. A slider takes the tissue from an early PanIN among normal acini to invasive glands in dense collagen, with collapsed vessels and T cells held out. Then come grades and histological variants with their H&E. A link leads on to the metastasis page.
 
-**PDA metastasis.** A body map shows how often each organ is involved in people with metastatic PDA, from MSK-MET (Nguyen et al., *Cell* 2022; one cancer centre, sequenced tumours, the whole course of disease). Click an organ for its share, a 95% interval, a note on why it is involved and the genomic findings. A switch compares PDA with PanNET or with all cancers. Below the map come H&E of the routes out of the gland (along nerves, into veins) and of metastases where they land.
+**PDA metastasis.** A body map shows how often each organ is involved in people with metastatic PDA, from MSK-MET (Nguyen et al., *Cell* 2022; one cancer centre, sequenced tumours, the whole course of disease). Click an organ for its share, a 95% interval, a note on why it is involved and the genomic findings. A switch compares PDA with all cancers. Below the map come H&E of the routes out of the gland (along nerves, into veins) and of metastases where they land.
 
 ![PDA page: desmoplasia and the tumour microenvironment](images/tour-tab-pda.jpg)
 

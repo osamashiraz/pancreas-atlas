@@ -1,21 +1,21 @@
-site,PAAD_pct,PANET_pct,PanCan_pct
-Distant LN,14,3,28
-Lung,26,6,37
-Pleura,5,0,16
-Mediastinum,0,0,4
-Liver,64,83,41
-Biliary tract,29,5,12
-Intra-Abd,42,22,29
-Bowel,27,4,15
-CNS/Brain,1,1,14
-Bone,14,15,33
-PNS,2,0,9
-Adrenal Gland,8,2,8
-Kidney,3,1,4
-Bladder/UT,1,0,8
-Female Genital,6,0,19
-Ovary,5,2,9
-Male Genital,1,0,9
-Skin,2,0,6
-Head and Neck,0,0,2
-Breast,0,0,1
+site,PAAD_pct,PanCan_pct
+Distant LN,14,28
+Lung,26,37
+Pleura,5,16
+Mediastinum,0,4
+Liver,64,41
+Biliary tract,29,12
+Intra-Abd,42,29
+Bowel,27,15
+CNS/Brain,1,14
+Bone,14,33
+PNS,2,9
+Adrenal Gland,8,8
+Kidney,3,4
+Bladder/UT,1,8
+Female Genital,6,19
+Ovary,5,9
+Male Genital,1,9
+Skin,2,6
+Head and Neck,0,2
+Breast,0,1

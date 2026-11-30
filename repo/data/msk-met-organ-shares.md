@@ -1,8 +1,7 @@
 # msk-met-organ-shares.csv
 
 Share (%) of people with metastatic disease who had at least one metastasis recorded at each of MSK-MET's 20 organ
-sites, for pancreatic adenocarcinoma (PAAD, 1,669 metastatic of 1,779), pancreatic neuroendocrine tumour (PANET, 189 of
-211) and all cancers (PanCan, 21,546 of 25,775). Ovary and female genital sites use women as the denominator, male
+sites, for pancreatic adenocarcinoma (PAAD, 1,669 metastatic of 1,779) and all cancers (PanCan, 21,546 of 25,775). Ovary and female genital sites use women as the denominator, male
 genital sites men.
 
 Source: Nguyen B, Fong C, Luthra A, et al. Cell 2022;185:563-575, doi:10.1016/j.cell.2022.01.003. Values were read from
