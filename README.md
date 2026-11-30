@@ -35,7 +35,7 @@ Understanding the biology and pathology of the pancreas has directly improved my
 
 Watch the [video](https://osamashiraz.github.io/pancreas-atlas/video/pancreas-atlas-showcase.mp4) for a tour. The bar at the top left switches pages; the button at the top right switches between light and dark themes.
 
-- **Atlas**: 52 entries with 80 openly licensed H&E images, from the normal gland to PDA and its look-alikes, with pins, side by side comparison, a features table and a quiz.
+- **Atlas**: 53 entries with 85 openly licensed H&E images, from the normal gland to PDA and its look-alikes, with pins, side by side comparison, a features table and a quiz.
 - **Pancreas**: the organ, its exocrine tissue and islets, how it secretes, and each cell's job beside its H&E.
 - **Pancreatitis**: how the gland injures itself, from acute to chronic, with real H&E.
 - **PDA precursors**: the PanIN to PDA progression model, its genetic changes, KRAS, and PanIN vs IPMN vs MCN.

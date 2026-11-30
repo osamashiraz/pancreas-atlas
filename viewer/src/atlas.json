@@ -2476,6 +2476,27 @@
    "species": "human",
    "images": [
     {
+     "src": "atlas/liver-metastasis-2.jpg",
+     "w": 454,
+     "h": 326,
+     "caption": "A resected liver metastasis of PDA: irregular, fused glands with mucin, infiltrating fibrous stroma. Scale bar 100 µm.",
+     "credit": "Miwa T et al. Surg Case Rep 2026, doi:10.70352/scrj.cr.26-0115, fig. 4B",
+     "licence": "CC BY 4.0",
+     "mag": "H&E",
+     "marks": [
+      [
+       0.45,
+       0.45,
+       2
+      ],
+      [
+       0.12,
+       0.55,
+       3
+      ]
+     ]
+    },
+    {
      "src": "atlas/liver-metastasis-1.jpg",
      "w": 960,
      "h": 650,
@@ -2495,11 +2516,28 @@
        2
       ]
      ]
+    },
+    {
+     "src": "atlas/liver-metastasis-3.jpg",
+     "w": 365,
+     "h": 234,
+     "caption": "Liver biopsy taken during surgery: malignant glands with large, crowded nuclei, consistent with metastatic pancreatic adenocarcinoma.",
+     "credit": "Al Zarkali O et al. Cureus 2025, doi:10.7759/cureus.79923, fig. 2C",
+     "licence": "CC BY 4.0",
+     "mag": "H&E, frozen section, 20x",
+     "marks": [
+      [
+       0.5,
+       0.55,
+       2
+      ]
+     ]
     }
    ],
    "glance": [
     "Liver tissue",
-    "A deposit of malignant glands with its own fibrous stroma"
+    "A deposit of malignant glands with its own fibrous stroma",
+    "Pale mucin in the gland spaces"
    ],
    "remember": "Distant spread goes chiefly to the liver, then the lungs.",
    "facts": {
@@ -2519,9 +2557,11 @@
     "Beger et al. 2023, ch. 134, p. 1037",
     "Beger et al. 2023, ch. 137, p. 1063",
     "Beger et al. 2023, ch. 133, p. 1033",
-    "Beger et al. 2023, ch. 123, p. 942–943"
+    "Beger et al. 2023, ch. 123, p. 942–943",
+    "Miwa et al. 2026, Surg Case Rep, doi:10.70352/scrj.cr.26-0115, fig. 4",
+    "Al Zarkali et al. 2025, Cureus, doi:10.7759/cureus.79923, fig. 2"
    ],
-   "thumb": "atlas/t-liver-metastasis-1.jpg"
+   "thumb": "atlas/t-liver-metastasis-2.jpg"
   },
   {
    "id": "pannet",
@@ -2621,7 +2661,29 @@
    "aka": "PanNEC; small-cell or large-cell",
    "line": "A poorly differentiated neuroendocrine cancer: sheets of pleomorphic cells with wide areas of necrosis.",
    "species": "human",
-   "images": [],
+   "images": [
+    {
+     "src": "atlas/pannec-1.jpg",
+     "w": 260,
+     "h": 290,
+     "caption": "Large-cell neuroendocrine carcinoma, resected after chemotherapy: solid sheets of large, round to polygonal cells with mitoses. Necrosis was slight in this specimen.",
+     "credit": "Tohmatsu Y et al. Surg Case Rep 2025, doi:10.70352/scrj.cr.24-0064, fig. 5D",
+     "licence": "CC BY 4.0",
+     "mag": "H&E, 400x",
+     "marks": [
+      [
+       0.3,
+       0.35,
+       1
+      ],
+      [
+       0.62,
+       0.62,
+       3
+      ]
+     ]
+    }
+   ],
    "glance": [
     "Solid sheets, without nests or ribbons",
     "Map-like areas of necrosis",
@@ -2649,8 +2711,10 @@
    ],
    "sources": [
     "Beger et al. 2023, ch. 99, p. 764–767",
-    "Kleeff et al. 2016, p. 3"
-   ]
+    "Kleeff et al. 2016, p. 3",
+    "Tohmatsu et al. 2025, Surg Case Rep, doi:10.70352/scrj.cr.24-0064, fig. 5"
+   ],
+   "thumb": "atlas/t-pannec-1.jpg"
   },
   {
    "id": "acinar-cell-carcinoma",
@@ -3572,6 +3636,80 @@
     "Miwa et al. 2026, Surg Case Rep, doi:10.70352/scrj.cr.26-0115, figs. 6–7"
    ],
    "thumb": "atlas/t-lung-metastasis-1.jpg"
+  },
+  {
+   "id": "peritoneal-metastasis",
+   "group": "spread",
+   "name": "Peritoneal metastasis",
+   "species": "human",
+   "line": "Glands of PDA growing in the peritoneum, the lining of the abdominal cavity, in dense fibrous stroma.",
+   "images": [
+    {
+     "src": "atlas/peritoneal-metastasis-1.jpg",
+     "w": 472,
+     "h": 194,
+     "caption": "Peritoneal metastasis of PDA before treatment: an angular malignant gland in dense fibrous stroma. Enlarged from a small source panel.",
+     "credit": "Detlefsen S et al. Pleura Peritoneum 2024, doi:10.1515/pp-2024-0001, fig. 4B (PM-PC)",
+     "licence": "CC BY 4.0",
+     "mag": "H&E, high power",
+     "marks": [
+      [
+       0.6,
+       0.58,
+       1
+      ],
+      [
+       0.44,
+       0.7,
+       2
+      ],
+      [
+       0.1,
+       0.12,
+       3
+      ]
+     ]
+    },
+    {
+     "src": "atlas/peritoneal-metastasis-2.jpg",
+     "w": 460,
+     "h": 194,
+     "caption": "The same biopsy at low power: infiltrating glands in the fibrous tissue of the peritoneum. Enlarged from a small source panel.",
+     "credit": "Detlefsen S et al. Pleura Peritoneum 2024, doi:10.1515/pp-2024-0001, fig. 4A (PM-PC)",
+     "licence": "CC BY 4.0",
+     "mag": "H&E, low power",
+     "marks": [
+      [
+       0.3,
+       0.55,
+       1
+      ],
+      [
+       0.55,
+       0.45,
+       3
+      ]
+     ]
+    }
+   ],
+   "glance": [
+    "An angular malignant gland lined by atypical cells",
+    "Pale secretion and debris in the gland",
+    "Dense pink fibrous stroma around the glands"
+   ],
+   "remember": "The deposit looks like the primary tumour: the same irregular glands in the same dense stroma.",
+   "features": {
+    "architecture": "Irregular, angular glands infiltrating fibrous tissue of the peritoneum, each surrounded by desmoplastic stroma."
+   },
+   "facts": {
+    "where": "MSK-MET groups the peritoneum with other intra-abdominal sites: 42% of people with metastatic PDA (one cancer centre, over the whole course of disease).",
+    "outlook": "Poor: median survival 7–8 months with combination chemotherapy, in selected patients."
+   },
+   "sources": [
+    "Nguyen et al. 2022, Cell 185:563–575, fig. 1 (MSK-MET)",
+    "Detlefsen et al. 2024, Pleura Peritoneum, doi:10.1515/pp-2024-0001, introduction and fig. 4"
+   ],
+   "thumb": "atlas/t-peritoneal-metastasis-1.jpg"
   }
  ]
 }

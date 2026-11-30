@@ -1775,8 +1775,7 @@ let fa, F, faCells, fc, Pc, I, fb, Pb, fk, Pk, fdu, Dseg, Da, Db, D, Dax, dCells
         + secHd('How it leaves the gland', 'Along nerves and into veins. Click a picture for its features.')
         + histoCards(['perineural-invasion', 'vascular-invasion'])
         + secHd('What it looks like where it lands', 'The same gland-forming cancer, in another organ.')
-        + histoCards(['lymph-node-metastasis', 'lung-metastasis'])
-        + `<p class="orgnote">The liver, the commonest site, has a photograph of a cut liver in the Atlas but no open H&amp;E yet. <button type="button" class="linkish" data-flat-entry="liver-metastasis">Liver metastasis &#9656;</button></p>`
+        + histoCards(['liver-metastasis', 'peritoneal-metastasis', 'lung-metastasis', 'lymph-node-metastasis'])
         + caveats(['These shares come from one cancer centre, over the whole course of disease; they are not the chance of spread at diagnosis.', 'A site with a low share can still matter for one person.', 'A metastasis keeps the look of PDA, so the pathologist compares it with the primary.']);
     } else {
       body = `<div class="abar"><h2>${esc(head[0])}</h2></div><p class="intro">${esc(head[1])}</p>`
